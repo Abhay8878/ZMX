@@ -1,0 +1,3 @@
+[submodule "src/common"]
+	path = src/common
+	url = https://github.com/Abhay8878/common-backend.git
